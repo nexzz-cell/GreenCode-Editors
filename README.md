@@ -2,6 +2,18 @@
 
 Android-first code editor built with Kotlin and Java, with a Java Swing desktop companion.
 
+<p align="center">
+  <img src="docs/icon.svg" width="112" alt="GreenCode Editors app icon" />
+</p>
+
+## App preview
+
+<p align="center">
+  <img src="docs/preview-ui.svg" alt="Illustrative GreenCode Editors home and code editor UI preview" width="100%" />
+</p>
+
+> **Preview note:** This is an illustrative UI preview based on the layouts and theme in the supplied project source. It is not a captured screenshot from a running APK. The supplied source archive does not contain actual app screenshots.
+
 ## Project structure
 
 ```text
@@ -12,7 +24,7 @@ app/                 Android application
 builder/             Shared builder blueprint JSON files
 desktop/             Java Swing desktop companion
 .github/workflows/   Android, desktop, iOS and CI workflows
-docs/                Builder and platform documentation
+docs/                Builder/platform documentation and preview assets
 gradle/wrapper/      Gradle wrapper configuration
 ```
 
@@ -36,6 +48,12 @@ gradle/wrapper/      Gradle wrapper configuration
 - Home, Editor, Tools and Settings sections, with app menus, share/export actions and adaptive launcher icon.
 
 Syntax highlighting does not mean every language can be executed. Languages without an included runtime are for editing and related text tools only.
+
+## App icon and interface assets
+
+- The icon displayed above is the project's own artwork from `docs/icon.svg`.
+- The Android adaptive launcher icon is defined by `app/src/main/res/drawable/ic_launcher_foreground.xml`, `ic_launcher_background.xml`, and the adaptive icon XML files in `mipmap-anydpi-v26/`.
+- Individual interface icons are the original vector drawable resources in `app/src/main/res/drawable/`. They are not replaced by unrelated icon packs.
 
 ## Requirements
 
