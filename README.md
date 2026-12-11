@@ -9,10 +9,10 @@ Android-first code editor built with Kotlin and Java, with a Java Swing desktop 
 ## App preview
 
 <p align="center">
-  <img src="docs/preview-ui.svg" alt="Illustrative GreenCode Editors home and code editor UI preview" width="100%" />
+  <img src="docs/full-ui-overview.svg" alt="GreenCode Editors full interface overview showing Home, Editor, Builder, Settings, and Preview screens" width="100%" />
 </p>
 
-> **Preview note:** This is an illustrative UI preview based on the layouts and theme in the supplied project source. It is not a captured screenshot from a running APK. The supplied source archive does not contain actual app screenshots.
+> **Preview note:** The five-screen image is a conceptual interface overview based on the supplied project structure and feature set. It is not a captured screenshot from a running APK; individual controls and visual details may differ from the implemented source.
 
 ## Project structure
 
